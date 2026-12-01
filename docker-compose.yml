@@ -21,7 +21,7 @@ services:
       retries: 12
 
   k6:
-    image: grafana/k6:2.3.0
+    image: grafana/k6:2.4.0
     profiles: ['tools'] # not started by `docker compose up`, only by `docker compose run`
     depends_on:
       api:
